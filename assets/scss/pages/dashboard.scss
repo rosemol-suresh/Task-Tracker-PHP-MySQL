@@ -1,0 +1,40 @@
+.dashboard-widgets {
+  .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    .fa-circle-info {
+      font-size: 0.75rem;
+    }
+    .dropdown {
+      .btn {
+        color: var(--text-color);
+      }
+    }
+  }
+
+  .timesheet-table {
+    table {
+      table-layout: fixed;
+      td,
+      th {
+        &:not(:first-child) {
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  .todo-table{
+    table {
+      table-layout: fixed;
+      td,
+      th {
+        &:not(:first-child) {
+          text-align: right;
+        }
+      }
+    }
+  }
+}

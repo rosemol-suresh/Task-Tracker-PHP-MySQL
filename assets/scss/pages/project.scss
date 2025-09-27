@@ -1,0 +1,10 @@
+.project-table{
+    table{
+        table-layout: fixed;
+        th, td{
+            &:first-child{
+                text-align: left;
+            }
+        }
+    }
+}
